@@ -7,9 +7,12 @@ This repository provides a simple yet powerful AutoHotkey v1.1 script that modif
 The script ensures specific actions trigger automatic maximization or smooth, controlled resizing, while leaving standard dragging behavior unaffected.
 
 
-<p align="center">
-  <img src="assets/behavior_diagram.svg" alt="Window Manager Smart Resize and Restore Rules" width="92%" />
-</p>
+```mermaid
+flowchart LR
+    A[Window Resize End] -->|Size >= 90% Work Area| B[Auto-Maximize]
+    C[Restore Button Click] --> D[Smooth Animated Restore]
+    E[Title Bar Drag] --> F[Native Aero Snap Restore]
+```
 
 ## ✨ Features
 
