@@ -6,6 +6,11 @@ This repository provides a simple yet powerful AutoHotkey v1.1 script that modif
 
 The script ensures specific actions trigger automatic maximization or smooth, controlled resizing, while leaving standard dragging behavior unaffected.
 
+
+<p align="center">
+  <img src="assets/behavior_diagram.svg" alt="Window Manager Smart Resize and Restore Rules" width="92%" />
+</p>
+
 ## ✨ Features
 
 This script implements the following customized window management rules:
